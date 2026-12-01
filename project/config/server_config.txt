@@ -1,0 +1,18 @@
+# ============================================================
+# Server Configuration File
+# Pass as argument: ./server config/server_config.txt
+# ============================================================
+
+# Network Settings
+PORT=8080
+
+# Version Management
+LATEST_VERSION=5
+
+# File Paths
+UPDATE_FILE=data/data.txt
+LOG_FILE=logs/server_log.txt
+
+# Authentication
+USERNAME=admin
+PASSWORD=12345

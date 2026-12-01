@@ -1,0 +1,19 @@
+# ============================================================
+# Client Configuration File
+# Pass as argument: ./client config/client1_config.txt
+# ============================================================
+
+# Server Connection
+SERVER_IP=127.0.0.1
+PORT=8080
+
+# Version
+CURRENT_VERSION=2
+
+# File Paths
+SAVE_DIR=data/
+LOG_FILE=logs/client_log.txt
+
+# Authentication
+USERNAME=admin
+PASSWORD=12345
